@@ -9,7 +9,7 @@ These are the methods behind the data shown in the two browsers. The text follow
 - **DCT cells:** transgenic mice expressing enhanced green fluorescent protein (eGFP) throughout the distal convoluted tubule (DCT) under the control of the parvalbumin (PvAlb) promoter (B6;129P2-Pvalb<sup>tm1(cre)Arbr</sup>/J; kindly provided by Dr. H. Monyer, University of Heidelberg, Germany).
   - The mice had been backcrossed for more than 10 generations to C57Bl/6JBomTac mice.
   - The genotype was verified by PCR on genomic DNA from tail biopsies (primers 5’-TAACTATGCGGCATCAGAGC-3’ and 5’-GCCTCCAGGTCGACTCTAGAG-3’).
-- **Diets:** the PvAlb-GFP mice received a control diet or a zero-potassium (zero-K) diet for 4 days.
+- **Diets:** the PvAlb-GFP mice received a control diet or a zero-potassium (zero-K) diet for 5 days.
 - **Pools:** the cells of the 3 mice of each diet condition were pooled, giving one pool per condition. Condition and pool therefore cannot be separated, and cells are not animal-level replicates.
 - **Sort plates:** each pool was sorted onto two 384-well plates (P1, P2), which are technical sort plates of the pooled cells. Control and zero-K cells were sorted and acquired in the same sessions.
 - **Housing:** standard cages, a 12:12 h artificial light-dark cycle, 21 ± 2 °C and 55% ± 2% humidity, with free access to water and standard rodent diet (1324 pellets, Altromin) until use.
